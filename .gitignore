@@ -1,0 +1,70 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Rentsifer security and backup exclusions
+*.bak
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated assets
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+
+# Laravel runtime data
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/app/*
+!/storage/app/.gitignore
+
+# PHPUnit generated files
+.phpunit.result.cache
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+/docs/API.backup.md
+
+# Timestamped backup files
+*.bak*
+
+# Additional timestamped source backups
+*.backup*
+*.before-*
+*.repair.bak
+/database/backups/
